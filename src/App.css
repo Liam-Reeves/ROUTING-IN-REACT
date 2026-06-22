@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+nav {
+  background-color: aqua;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: auto;
+
+}
+
+.nav-link {
+  text-align: center;
+  padding: auto;
+  color: red;
+  gap: 1rem;
+  font-size: 40px;
+
+  text-decoration: none;
+  transition: 0.3s ease;
+
+}
+
+.nav-link:hover {
+  transform: scale(1.2);
+
+}
